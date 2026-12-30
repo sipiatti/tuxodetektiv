@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuxodetektiv"
+version = "0.1.0"
+description = "Tuxo Detektív - antarktiszi deduktív logikai játék / Antarctic deductive logic puzzle"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Siposs Attila", email = "sipiatti@gmail.com" }]
+dependencies = ["pygame>=2.1", "numpy>=1.20"]
+
+[project.scripts]
+tuxodetektiv = "tuxodetektiv.app:main"
+
+[tool.setuptools]
+packages = ["tuxodetektiv"]
+
+[tool.setuptools.package-data]
+tuxodetektiv = ["assets/fonts/*"]
